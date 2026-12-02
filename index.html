@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantilla de práctica</title>
+</head>
+<body>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .contenedor {
+      width: 76%;
+      margin: auto;
+    }
+
+    /* Encabezado */
+    .encabezado {
+      background: #8bcbd7;
+      padding: 30px 0;
+    }
+    .menu {
+      display: flex;
+      justify-content: space-between;
+    }
+    .menu-izquierda, .menu-derecha {
+      display: flex;
+      gap: 35px;
+    }
+    .enlace {
+      background: #fcfdfe;
+      width: 120px;
+      height: 12px;
+    }
+
+    /* Parte celeste */
+    .principal {
+      background: #d9f1f6;
+      padding: 40px 0;
+    }
+    .fila-principal {
+      display: flex;
+      justify-content: space-between;
+    }
+    .recuadro {
+      background: #f3f5f7;
+      width: 25%;
+      height: 245px;
+    }
+    .recuadro-titulo {
+      background: #707780;
+      height: 35px;
+    }
+    .campo {
+      background: #fcfdfe;
+      width: 55%;
+      height: 18px;
+      margin: 20px auto 0;
+    }
+    .boton {
+      background: #8bcbd7;
+      width: 55%;
+      height: 18px;
+      margin: 20px auto 0;
+    }
+    .texto-principal {
+      width: 65%;
+    }
+    .titulo-principal {
+      background: #8bcbd7;
+      width: 50%;
+      height: 25px;
+    }
+    .renglon {
+      background: #fcfdfe;
+      height: 8px;
+      margin-top: 15px;
+    }
+    .renglon-corto {
+      width: 50%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Parte blanca */
+    .contenido {
+      padding: 45px 0 100px;
+    }
+    .titulo-seccion {
+      background: #707780;
+      height: 20px;
+      margin-bottom: 35px;
+    }
+    .linea-intro {
+      background: #d3d5d7;
+      height: 8px;
+      margin-top: 15px;
+    }
+    .linea-intro-corta {
+      width: 50%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .tarjetas {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 60px;
+    }
+    .tarjeta {
+      width: 26%;
+    }
+    .imagen {
+      background: #8bcbd7;
+      height: 145px;
+    }
+    .titulo-tarjeta {
+      background: #707780;
+      height: 25px;
+      margin-top: 45px;
+    }
+    .linea-tarjeta {
+      background: #d3d5d7;
+      height: 8px;
+      margin-top: 25px;
+    }
+    .linea-tarjeta-corta {
+      width: 50%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Pie */
+    .pie {
+      background: #707780;
+      padding: 30px 0;
+    }
+    .pie-contenido {
+      display: flex;
+      justify-content: space-between;
+    }
+    .dato-largo, .dato-corto {
+      background: #d3d5d7;
+      height: 8px;
+    }
+    .dato-largo { width: 50%; }
+    .dato-corto { width: 13%; }
+  </style>
+
+  <header class="encabezado">
+    <div class="contenedor menu">
+      <div class="menu-izquierda">
+        <div class="enlace"></div>
+        <div class="enlace"></div>
+      </div>
+      <div class="menu-derecha">
+        <div class="enlace"></div>
+        <div class="enlace"></div>
+        <div class="enlace"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="principal">
+      <div class="contenedor fila-principal">
+        <div class="recuadro">
+          <div class="recuadro-titulo"></div>
+          <div class="campo"></div>
+          <div class="campo"></div>
+          <div class="campo"></div>
+          <div class="boton"></div>
+        </div>
+        <div class="texto-principal">
+          <div class="titulo-principal"></div>
+          <div class="renglon"></div>
+          <div class="renglon"></div>
+          <div class="renglon"></div>
+          <div class="renglon"></div>
+          <div class="renglon renglon-corto"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="contenedor">
+        <div class="titulo-seccion"></div>
+        <div class="linea-intro"></div>
+        <div class="linea-intro"></div>
+        <div class="linea-intro linea-intro-corta"></div>
+
+        <div class="tarjetas">
+          <div class="tarjeta">
+            <div class="imagen"></div>
+            <div class="titulo-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta linea-tarjeta-corta"></div>
+          </div>
+          <div class="tarjeta">
+            <div class="imagen"></div>
+            <div class="titulo-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta linea-tarjeta-corta"></div>
+          </div>
+          <div class="tarjeta">
+            <div class="imagen"></div>
+            <div class="titulo-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta"></div>
+            <div class="linea-tarjeta linea-tarjeta-corta"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <div class="dato-largo"></div>
+      <div class="dato-corto"></div>
+      <div class="dato-corto"></div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
